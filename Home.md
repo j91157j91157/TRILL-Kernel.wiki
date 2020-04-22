@@ -92,6 +92,10 @@ $ sudo brctl addbr br0
 $ sudo brctl addif br0 eth0
 $ sudo brctl addif br0 eth1
 $ sudo brctl addif br0 eth2
+$ sudo ifconfig br0 up
+$ sudo ifconfig eth0 up
+$ sudo ifconfig eth1 up
+$ sudo ifconfig eth2 up
 ```
 ------------------------------------------------------------------
 # Step 3： Troubleshooting
